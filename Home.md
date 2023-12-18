@@ -1,11 +1,10 @@
-# Home
-## Introduction
+# Introduction
 
 k3config is a web application that simplify the keycube key layout configuration process for the end user.
 
 You can get additionnal information by viewing the following pages.
 
-## Technologies
+# Technologies
 
 The k3config is web application written in Html, Css, Javascript; on top of that the bootstrap-icons library is used to render the appropriate icons.
 
@@ -14,7 +13,7 @@ The project aims to use the WebHID protocol in order to remap the keycube layout
 
 K3config can currently import & export the keycube configuration through a JSON file (see *template.json*or the *Json Format* wiki page).
 
-## Interface
+# Interface
 
 The k3config web application relies currently heavily on 3 keycube components :
 - **net** : displays the current keycube keymap through a net view of the keycube
@@ -28,7 +27,7 @@ On top of these components / views an option menu allows the users to perform th
 - **Import JSON**
 - **Toggle theme**
 
-## JSON format
+# JSON format
 
 This section is made specifically to describe and comment the keymap in the JSON format.
 
