@@ -41,10 +41,10 @@ This section is made specifically to describe and comment the keymap in the JSON
 ```
 
 This part of the Json format describe some metadata about the keycube :
-- "version" : gives the current keycube version of the Json file
-- "keycube-id" : specify for which keyboard is the Json intended for (here for a keycube with 3 keys by 3 keys).
-- "name" : contains a name for the Keymap
-- "description" : contains a short description about the keymap
+- **"version"** : gives the current keycube version of the Json file
+- **"keycube-id"** : specify for which keyboard is the Json intended for (here for a keycube with 3 keys by 3 keys).
+- **"name"** : contains a name for the Keymap
+- **"description"** : contains a short description about the keymap
 
 The metadata for the keycube is fairly similar to the Qmk or Via Json format, however there is a minor difference in the way key layers are defined :
 ```
